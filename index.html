@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> ⚡🅱🅴🅽 𝟣𝟢⚡</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+      <div class="logo">
+   <img src="ben10_logo-removebg-preview.png" alt="Ben 10 Logo" class="logo-img">
+      </div>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#aliens">Aliens</a>
+      <a href="#ultimatealien.html">Ultimate Aliens</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <!-- ===== HOME ===== -->
+<div class="logo2">
+  <section id="home" class="hero">
+  </section>
+</div>
+  
+<!-- ===== ALIEN FORCE ===== -->
+<div>
+  <section id="aliens" class="aliens">
+    <h2>Alien Force</h2>
+  
+<div class="alien-video">
+  <video class="green-glow" onclick="playAndRedirect(this, 'aliens.html')">
+    <source src="Video Project 2.mp4" type="video/mp4">
+  </video>
+</div>
+</div> 
+
+<!-- ===== ULTIMATE ALIEN FORCE ===== -->
+ <div> 
+  <section id="ultimatealien.html" class="ultimate-aliens">
+    <h2>Ultimate Alien Force</h2>
+<div class="alien-video ">
+  <video class="blue-glow" onclick="playAndRedirect(this, 'ultimatealien.html')">
+    <source src="Video Project 4.mp4" type="video/mp4">
+  </video>
+</div>
+</div>  
+ <script>
+  function playAndRedirect(video, page) {
+    video.play();
+
+    video.onended = () => {
+      window.location.href = page;
+    };
+  }
+</script>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <div  class="abot">
+      <h1>ABOUT</h1>
+      <p>Ben 10 is a young hero who discovers a powerful alien device called the Omnitrix, which allows him to transform into different alien forms.
+      Each alien has unique abilities, giving Ben the power to fight villains and protect the universe.
+      In Alien Force and Ultimate Alien, Ben becomes more mature and responsible, facing bigger threats with courage and intelligence.
+      Ben 10 represents heroism, teamwork, and the power of making the right choices.</p>
+    </div>
+    
+  </section>
+  
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="foter">
+        <div class="f-panal4">
+            <a>Condition of use. </a>
+            <a>Privacy Choices.. </a>
+            <a>Privacy of ads... </a>
+        </div>  
+        
+        <div class="copyright">
+            © 1996-2025, YB Ben10 Slider, Inc. or its affiliates
+        </div>      
+    </div>
+    <section >
+          <div class="social-linkcontainer">
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+        </div>
+</section>
+    <div class="oner">
+        <p>⚡ Made by YASHU ⚡</p>
+    </div>  
+</footer> 
+
+
+</body>
+</html>
